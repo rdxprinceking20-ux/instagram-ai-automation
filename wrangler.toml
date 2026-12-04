@@ -2,3 +2,4 @@
 name = "instagram-ai-automation"
 main = "src/index.js"
 compatibility_date = "2026-12-04"
+compatibility_flags = ["nodejs_compat"]
